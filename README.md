@@ -18,7 +18,7 @@ Benötigt macOS 14 oder neuer.
 
 ## iPad- und iPhone-App
 
-Podium Remote erscheint in Kürze im **App Store**. Du lädst es kostenlos, testest 7 Tage lang alles mit deinem Mac und schaltest es danach einmalig frei – kein Abo. Mehr auf [getpodium.de](https://getpodium.de/).
+Podium Remote gibt es im **[App Store](https://apps.apple.com/app/id6828098115)**. Du lädst es kostenlos, testest 7 Tage lang alles mit deinem Mac und schaltest es danach einmalig frei – kein Abo. Mehr auf [getpodium.de](https://getpodium.de/).
 
 ## Sicher und privat
 
